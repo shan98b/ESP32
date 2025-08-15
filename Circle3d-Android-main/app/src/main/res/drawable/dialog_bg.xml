@@ -1,0 +1,9 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@android:color/transparent" />
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/white" /> <!-- Set the desired background color here -->
+            <corners android:radius="0dp" /> <!-- Set the corner radius to 0 to make it completely transparent -->
+        </shape>
+    </item>
+</layer-list>

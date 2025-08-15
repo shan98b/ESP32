@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@drawable/app_bg">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/constraintLayout2"
+        android:layout_width="0.0dip"
+        android:layout_height="64.0dip"
+        android:layout_marginTop="20.0dip"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@id/titleTextview"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Content"
+            android:fontFamily="@font/nohemi"
+            android:textColor="@color/white"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.498"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.49" />
+
+        <ImageButton
+            android:id="@id/imageButtonExit"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="15.0dip"
+            android:layout_marginLeft="15.0dip"
+            android:background="@drawable/btn_back"
+            android:scaleType="fitCenter"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <Button
+            android:id="@id/buttonAction"
+            android:layout_width="80.0dip"
+            android:layout_height="30.0dip"
+            android:background="@drawable/btn_wifi"
+            android:text="Upload"
+            android:textColor="@color/white"
+            android:textSize="12.0sp"
+            app:layout_constraintBottom_toBottomOf="@id/titleTextview"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/titleTextview" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <LinearLayout
+        android:id="@id/chooseImage"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_marginTop="84.0dip"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/chooseImageRealtivelayout"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_margin="0.0dip"
+            android:background="@color/grey_10a">
+
+            <ImageView
+                android:id="@id/CurrentImage"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="0.0dip"
+                android:adjustViewBounds="true"
+                android:alpha="1.0"
+                android:scaleType="matrix"
+                android:src="@drawable/circle"
+                tools:layout_editor_absoluteY="1dp" />
+
+            <ImageView
+                android:id="@id/Circle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="0.0dip"
+                android:layout_marginStart="0.0dip"
+                android:scaleType="fitXY"
+                android:src="@drawable/circle" />
+
+            <CheckBox
+                android:id="@+id/background_remover_check_box"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@+id/CurrentImage"
+                android:layout_marginTop="16dp"
+                android:layout_marginStart="16dp"
+                android:buttonTint="@color/white"
+                android:checked="false"
+                android:padding="8dp"
+                android:text="Remove Background"
+                android:visibility="gone"
+                android:textAppearance="?android:attr/textAppearanceMedium"
+                android:textColor="@color/white"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/CurrentImage" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

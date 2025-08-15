@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "925695372433",
+    "project_id": "showcase-holograms",
+    "storage_bucket": "showcase-holograms.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:925695372433:android:3251d811a7cb952e276330",
+        "android_client_info": {
+          "package_name": "com.machete.circle3d"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "925695372433-vom7nkrck60neh5e2fspqk8huue9s88f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYQKWS_K1xxGoe9EKgdg6X2mLPgVtpSN8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "925695372433-vom7nkrck60neh5e2fspqk8huue9s88f.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

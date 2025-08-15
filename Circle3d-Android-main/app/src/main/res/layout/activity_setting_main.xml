@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@drawable/app_bg">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/constraintLayout2"
+        android:layout_width="0.0dip"
+        android:layout_height="64.0dip"
+        android:layout_marginTop="30.0dip"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@id/titleTextview"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="Settings"
+            android:gravity="center"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:letterSpacing="0.1"
+            android:fontFamily="@font/nohemi"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.355" />
+
+        <ImageButton
+            android:id="@id/imageButtonExit"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="15.0dip"
+            android:layout_marginLeft="15.0dip"
+            android:background="@android:color/transparent"
+            android:scaleType="fitCenter"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/btn_back" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/constraintLayout3"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/constraintLayout2">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/constraintLayout"
+            android:layout_width="0.0dip"
+            android:layout_height="0.0dip"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.0">
+
+            <TextView
+                android:id="@id/textViewDeviceManage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15.0dip"
+                android:text="设备管理"
+                android:textSize="18.0sp"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/textViewParam"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="128.0dip"
+                android:text="参数设置"
+                android:textSize="18.0sp"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.498"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/textViewBrightness"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="240.0dip"
+                android:text="亮度"
+                android:visibility="invisible"
+                android:textSize="18.0sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.498"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/textViewRotation"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="348.0dip"
+                android:text="Rotation"
+                android:textSize="18.0sp"
+                android:visibility="gone"
+                android:textColor="@color/white"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.498"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <Button
+                android:id="@id/buttonFormat"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20.0dip"
+                android:background="@android:color/transparent"
+                android:text="格式化"
+                android:textAllCaps="false"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.278"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/textViewDeviceManage" />
+
+            <Button
+                android:id="@id/buttonChooseLanguage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@android:color/transparent"
+                android:text="选择语言"
+                android:textAllCaps="false"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="@id/buttonWifiSetting"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.114"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@id/buttonWifiSetting" />
+
+            <Button
+                android:id="@id/buttonWifiSetting"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20.0dip"
+                android:background="@android:color/transparent"
+                android:text="Wi-Fi设置"
+                android:textAllCaps="false"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/textViewParam" />
+
+            <Button
+                android:id="@id/buttonDuration"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@android:color/transparent"
+                android:text="图片播放时长"
+                android:textAllCaps="false"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="@id/buttonWifiSetting"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.86"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@id/buttonWifiSetting"
+                app:layout_constraintVertical_bias="0.0" />
+
+            <Button
+                android:id="@id/buttonFormatClearDisk"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@android:color/transparent"
+                android:text="垃圾清理"
+                android:textAllCaps="false"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="@id/buttonFormat"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.662"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@id/buttonFormat" />
+
+            <ImageButton
+                android:id="@id/imageButtonDecreaseBright"
+                android:layout_width="30.0dip"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32.0dip"
+                android:visibility="invisible"
+                android:background="@android:color/transparent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.262"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/textViewBrightness"
+                app:srcCompat="@drawable/modebrightnesssubday" />
+
+            <ImageButton
+                android:id="@id/imageButtonRotateCountwise"
+                android:layout_width="30.0dip"
+                android:layout_height="30.0dip"
+                android:layout_marginTop="140.0dip"
+                android:background="@android:color/transparent"
+                android:scaleType="fitXY"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.262"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/textViewBrightness"
+                app:srcCompat="@drawable/icons8rotateleft96" />
+
+            <ImageButton
+                android:id="@id/imageButtonRotateWise"
+                android:layout_width="30.0dip"
+                android:layout_height="30.0dip"
+                android:background="@android:color/transparent"
+                android:scaleType="fitXY"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="@id/imageButtonRotateCountwise"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.702"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@id/imageButtonRotateCountwise"
+                app:layout_constraintVertical_bias="1.0"
+                app:srcCompat="@drawable/icons8rotateright96" />
+
+            <ImageButton
+                android:id="@id/imageButtonIncreaseBrightness"
+                android:layout_width="30.0dip"
+                android:layout_height="30.0dip"
+                android:visibility="invisible"
+                android:background="@android:color/transparent"
+                app:layout_constraintBottom_toBottomOf="@id/imageButtonDecreaseBright"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.702"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@id/imageButtonDecreaseBright"
+                app:layout_constraintVertical_bias="0.0"
+                app:srcCompat="@drawable/modebrightnessaddday" />
+
+            <Button
+                android:id="@+id/btnFaqNHelp"
+                android:layout_width="350dp"
+                android:layout_height="60dp"
+                android:layout_marginHorizontal="50dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginBottom="256dp"
+                android:paddingHorizontal="40dp"
+                android:background="@drawable/btn_faq_n_help"
+                app:layout_constraintBottom_toBottomOf="@+id/imageButtonDecreaseBright"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:ignore="MissingConstraints" />
+
+
+            <Button
+                android:id="@+id/btnContactUs"
+                android:layout_width="350dp"
+                android:layout_height="60dp"
+                android:layout_marginHorizontal="50dp"
+                android:layout_marginTop="15dp"
+                android:paddingHorizontal="40dp"
+                android:background="@drawable/btn_contact_us"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/btnFaqNHelp"
+                tools:ignore="MissingConstraints" />
+
+            <Button
+                android:id="@+id/btnTutorial"
+                android:layout_width="350dp"
+                android:layout_height="60dp"
+                android:layout_marginTop="15dp"
+                android:paddingHorizontal="40dp"
+                android:background="@drawable/btn_view_tutorial"
+                android:visibility="visible"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/btnContactUs"
+                tools:ignore="MissingConstraints" />
+
+            <RelativeLayout
+                android:id="@+id/layoutRotation"
+                android:layout_width="350dp"
+                android:layout_height="60dp"
+                android:layout_marginTop="15dp"
+                android:background="@drawable/btn_setting_bg"
+                android:visibility="visible"
+                android:orientation="horizontal"
+                android:paddingHorizontal="10dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/btnTutorial"
+                tools:ignore="MissingConstraints">
+
+                <ImageView
+                    android:id="@+id/ivIr"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_centerVertical="true"
+                    android:background="@drawable/btn_setting_circle"/>
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Image Rotation"
+                    android:textColor="@color/white"
+                    android:fontFamily="@font/nohemi"
+                    android:layout_centerVertical="true"
+                    android:textStyle="bold"
+                    android:layout_toEndOf="@id/ivIr"
+                    android:layout_marginHorizontal="15dp"/>
+
+                <ImageView
+                    android:id="@+id/btnRotateClockWise"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:padding="5dp"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="10dp"
+                    android:layout_alignParentEnd="true"
+                    android:src="@drawable/icons8rotateright96"
+                    app:tint="@color/white" />
+
+                <ImageView
+                    android:id="@+id/btnRotateAntiClockWise"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:padding="5dp"
+                    android:layout_centerVertical="true"
+                    android:layout_marginHorizontal="10dp"
+                    android:layout_toStartOf="@id/btnRotateClockWise"
+                    android:src="@drawable/icons8rotateleft96"
+                    app:tint="@color/white" />
+
+
+
+            </RelativeLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

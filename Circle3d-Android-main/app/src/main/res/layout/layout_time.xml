@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="#fff7f7f7" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ycuwq.datepicker.time.HourPicker android:id="@id/hourPicker_layout_time" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:halfVisibleItemCount="2" app:indicatorText="@string/ycuwq_datepicker_hour" app:indicatorTextSize="12.0sp" app:wheelCyclic="true" />
+    <com.ycuwq.datepicker.time.MinutePicker android:id="@id/minutePicker_layout_time" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:halfVisibleItemCount="2" app:indicatorText="@string/ycuwq_datepicker_minute" app:indicatorTextSize="12.0sp" app:wheelCyclic="true" />
+</LinearLayout>

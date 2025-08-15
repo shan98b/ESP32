@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/alertDialog"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@drawable/bg_carddd"
+    android:gravity="bottom"
+    android:orientation="vertical">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="fill_parent"
+        android:layout_height="330.0dip"
+        android:background="@drawable/bg_card_2">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="0.0dip"
+            android:layout_height="0.0dip"
+            android:layout_marginTop="1.0dip"
+            android:layout_marginBottom="1.0dip"
+            android:background="@drawable/bg_carddd"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:id="@id/textViewTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18.0dip"
+                android:text="请确认"
+                android:textColor="@color/white"
+                android:fontFamily="@font/nohemi"
+                android:textSize="17.0sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/textViewContent"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="123.0dip"
+                android:layout_marginTop="10.0dip"
+                android:layout_marginEnd="130.0dip"
+                android:text="提示"
+                android:fontFamily="@font/nohemi"
+                android:textColor="@color/white"
+                android:textSize="17.0sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/textViewTitle" />
+
+
+            <Button
+                android:id="@id/buttonConfirmStandard"
+                android:layout_width="0.0dip"
+                android:layout_height="44.0dip"
+                android:layout_marginTop="10.0dip"
+                android:background="@drawable/btn_wifi"
+                android:text="确认"
+                android:textColor="@color/white"
+                android:fontFamily="@font/nohemi"
+                app:layout_constraintEnd_toEndOf="@id/filenameEditText"
+                app:layout_constraintStart_toStartOf="@id/filenameEditText"
+                app:layout_constraintTop_toBottomOf="@id/filenameEditText" />
+
+            <Button
+                android:id="@id/buttonConfirmColorful"
+                android:layout_width="0.0dip"
+                android:layout_height="44.0dip"
+                android:layout_marginTop="20.0dip"
+                android:background="@drawable/btn_wifi"
+                android:text="确认"
+                android:textColor="@color/white"
+                android:fontFamily="@font/nohemi"
+                app:layout_constraintEnd_toEndOf="@id/buttonConfirmStandard"
+                app:layout_constraintStart_toStartOf="@id/buttonConfirmStandard"
+                app:layout_constraintTop_toBottomOf="@id/buttonConfirmStandard" />
+
+            <Button
+                android:id="@id/buttonConfirmHighlight"
+                android:layout_width="0.0dip"
+                android:layout_height="44.0dip"
+                android:layout_marginTop="10.0dip"
+                android:background="@drawable/btn_wifi"
+                android:text="确认"
+                android:textColor="@color/white"
+                android:fontFamily="@font/nohemi"
+                app:layout_constraintEnd_toEndOf="@id/buttonConfirmColorful"
+                app:layout_constraintStart_toStartOf="@id/buttonConfirmColorful"
+                app:layout_constraintTop_toBottomOf="@id/buttonConfirmColorful" />
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@id/guideline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintGuide_percent="0.5" />
+
+            <EditText
+                android:id="@id/filenameEditText"
+                style="@style/Widget.AppCompat.EditText"
+                android:layout_width="0.0dip"
+                android:layout_height="30.0dip"
+                android:layout_marginStart="20.0dip"
+                android:layout_marginTop="25.0dip"
+                android:layout_marginEnd="20.0dip"
+                android:background="@drawable/bg_card"
+                android:ems="10"
+                android:fontFamily="@font/nohemi"
+                android:textColor="@color/white"
+                android:inputType="textPersonName"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/textViewContent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

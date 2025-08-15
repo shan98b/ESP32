@@ -1,0 +1,430 @@
+<!--<?xml version="1.0" encoding="utf-8"?>-->
+<!--<androidx.constraintlayout.widget.ConstraintLayout-->
+<!--    android:background="@drawable/app_bg"-->
+<!--    android:layout_width="match_parent"-->
+<!--    android:layout_height="match_parent"-->
+<!--    xmlns:android="http://schemas.android.com/apk/res/android"-->
+<!--    xmlns:app="http://schemas.android.com/apk/res-auto">-->
+
+<!--    <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--        android:id="@id/constraintLayout2"-->
+<!--        android:layout_width="0.0dip"-->
+<!--        android:layout_height="64.0dip"-->
+<!--        android:layout_marginTop="20.0dip"-->
+<!--        android:background="@color/transparent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent">-->
+
+<!--        <TextView-->
+<!--            android:id="@id/titleTextview"-->
+<!--            android:layout_width="100dp"-->
+<!--            android:layout_height="40dp"-->
+<!--            android:gravity="center"-->
+<!--            android:letterSpacing="0.1"-->
+<!--            android:textAlignment="center"-->
+<!--            android:textStyle="bold"-->
+<!--            android:fontFamily="@font/nohemi"-->
+<!--            android:textColor="@color/white"-->
+<!--            android:text="Clock"-->
+<!--            app:layout_constraintBottom_toBottomOf="parent"-->
+<!--            app:layout_constraintEnd_toEndOf="parent"-->
+<!--            app:layout_constraintStart_toStartOf="parent"-->
+<!--            app:layout_constraintTop_toTopOf="parent"-->
+<!--            app:layout_constraintVertical_bias="0.355" />-->
+
+<!--        <ImageButton-->
+<!--            android:id="@id/imageButtonExit"-->
+<!--            android:background="@android:color/transparent"-->
+<!--            android:layout_width="50dp"-->
+<!--            android:layout_height="50dp"-->
+<!--            android:src="@drawable/btn_back"-->
+<!--            android:scaleType="fitCenter"-->
+<!--            android:layout_marginLeft="15.0dip"-->
+<!--            android:layout_marginStart="15.0dip"-->
+<!--            app:layout_constraintBottom_toBottomOf="parent"-->
+<!--            app:layout_constraintStart_toStartOf="parent"-->
+<!--            app:layout_constraintTop_toTopOf="parent" />-->
+<!--    </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+<!--    <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--        android:id="@id/constraintLayout3"-->
+<!--        android:layout_width="0.0dip"-->
+<!--        android:layout_height="0.0dip"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toBottomOf="@id/constraintLayout2">-->
+
+<!--        <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--            android:id="@id/constraintLayout"-->
+<!--            android:layout_width="0.0dip"-->
+<!--            android:layout_height="0.0dip"-->
+<!--            app:layout_constraintBottom_toBottomOf="parent"-->
+<!--            app:layout_constraintEnd_toEndOf="parent"-->
+<!--            app:layout_constraintStart_toStartOf="parent"-->
+<!--            app:layout_constraintTop_toTopOf="parent">-->
+
+<!--            <TextView-->
+<!--                android:textSize="18.0sp"-->
+<!--                android:id="@id/textViewClockOnOff"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_marginTop="40.0dip"-->
+<!--                android:text="Clock"-->
+<!--                android:textColor="@color/white"-->
+<!--                android:fontFamily="@font/nohemi"-->
+<!--                app:layout_constraintEnd_toEndOf="parent"-->
+<!--                app:layout_constraintHorizontal_bias="0.109"-->
+<!--                app:layout_constraintStart_toStartOf="parent"-->
+<!--                app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--            <RadioGroup-->
+<!--                android:orientation="horizontal"-->
+<!--                android:id="@id/radioGroupOnOff"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_marginEnd="20.0dip"-->
+<!--                app:layout_constraintBottom_toBottomOf="@id/textViewClockOnOff"-->
+<!--                app:layout_constraintEnd_toEndOf="parent"-->
+<!--                app:layout_constraintTop_toTopOf="@id/textViewClockOnOff">-->
+
+<!--                <RadioButton-->
+<!--                    android:id="@id/radioButtonOn"-->
+<!--                    android:layout_width="fill_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:fontFamily="@font/nohemi"-->
+<!--                    android:textColor="@color/white"-->
+<!--                    android:text="On" />-->
+
+<!--                <RadioButton-->
+<!--                    android:id="@id/radioButtonOff"-->
+<!--                    android:layout_width="fill_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:fontFamily="@font/nohemi"-->
+<!--                    android:textColor="@color/white"-->
+<!--                    android:text="Off" />-->
+<!--            </RadioGroup>-->
+
+<!--            <TextView-->
+<!--                android:textSize="18.0sp"-->
+<!--                android:id="@id/textViewClockColor"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_marginTop="104.0dip"-->
+<!--                android:text="Needle Color"-->
+<!--                android:fontFamily="@font/nohemi"-->
+<!--                android:textColor="@color/white"-->
+<!--                app:layout_constraintEnd_toEndOf="parent"-->
+<!--                app:layout_constraintHorizontal_bias="0.109"-->
+<!--                app:layout_constraintStart_toStartOf="parent"-->
+<!--                app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--            <RadioGroup-->
+<!--                android:orientation="horizontal"-->
+<!--                android:id="@id/radioGroupColor"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_marginEnd="20.0dip"-->
+<!--                app:layout_constraintBottom_toBottomOf="@id/textViewClockColor"-->
+<!--                app:layout_constraintEnd_toEndOf="parent"-->
+<!--                app:layout_constraintTop_toTopOf="@id/textViewClockColor">-->
+
+<!--                <RadioButton-->
+<!--                    android:id="@id/radioButtonColorWhite"-->
+<!--                    android:layout_width="fill_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:fontFamily="@font/nohemi"-->
+<!--                    android:textColor="@color/white"-->
+<!--                    android:text="White" />-->
+
+<!--                <RadioButton-->
+<!--                    android:id="@id/radioButtonColorBlack"-->
+<!--                    android:layout_width="fill_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:fontFamily="@font/nohemi"-->
+<!--                    android:textColor="@color/white"-->
+<!--                    android:text="Black" />-->
+<!--            </RadioGroup>-->
+
+<!--            <RadioGroup-->
+<!--                android:orientation="horizontal"-->
+<!--                android:id="@id/radioGroupPanelType"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_marginTop="50.0dip"-->
+<!--                app:layout_constraintEnd_toEndOf="parent"-->
+<!--                app:layout_constraintStart_toStartOf="parent"-->
+<!--                app:layout_constraintTop_toBottomOf="@id/textViewClockColor">-->
+
+<!--                <RadioButton-->
+<!--                    android:id="@id/radioButtonTypeDigital"-->
+<!--                    android:layout_width="fill_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:fontFamily="@font/nohemi"-->
+<!--                    android:textColor="@color/white"-->
+<!--                    android:text="Digital" />-->
+
+<!--                <RadioButton-->
+<!--                    android:id="@id/radioButtonTypeSymbol"-->
+<!--                    android:layout_width="fill_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:text="Symbol"-->
+<!--                    android:fontFamily="@font/nohemi"-->
+<!--                    android:textColor="@color/white"-->
+<!--                    android:layout_weight="1.0" />-->
+
+<!--                <RadioButton-->
+<!--                    android:id="@id/radioButtonTypeConstellion"-->
+<!--                    android:layout_width="fill_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:text="Constealltion"-->
+<!--                    android:fontFamily="@font/nohemi"-->
+<!--                    android:textColor="@color/white"-->
+<!--                    android:layout_weight="1.0" />-->
+
+<!--                <RadioButton-->
+<!--                    android:id="@id/radioButtonTypeChinese"-->
+<!--                    android:layout_width="fill_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:fontFamily="@font/nohemi"-->
+<!--                    android:textColor="@color/white"-->
+<!--                    android:text="Zodiac" />-->
+<!--            </RadioGroup>-->
+
+<!--            <TextView-->
+<!--                android:textSize="18.0sp"-->
+<!--                android:id="@id/textViewTimeDisplay"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_marginTop="332.0dip"-->
+<!--                android:text="开机显示时间"-->
+<!--                android:visibility="gone"-->
+<!--                app:layout_constraintEnd_toEndOf="parent"-->
+<!--                app:layout_constraintHorizontal_bias="0.104"-->
+<!--                app:layout_constraintStart_toStartOf="parent"-->
+<!--                app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--            <Button-->
+<!--                android:id="@id/buttonTimeSelector"-->
+<!--                android:background="@color/clearColor"-->
+<!--                android:layout_width="0.0dip"-->
+<!--                android:layout_height="0.0dip"-->
+<!--                android:visibility="gone"-->
+<!--                app:layout_constraintBottom_toBottomOf="@id/editTextTextPersonName"-->
+<!--                app:layout_constraintEnd_toEndOf="@id/editTextTextPersonName"-->
+<!--                app:layout_constraintStart_toStartOf="@id/editTextTextPersonName"-->
+<!--                app:layout_constraintTop_toTopOf="@id/editTextTextPersonName" />-->
+
+<!--            <EditText-->
+<!--                android:id="@id/editTextTextPersonName"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="00:00:00"-->
+<!--                android:ems="10"-->
+<!--                android:inputType="textPersonName"-->
+<!--                android:visibility="gone"-->
+<!--                android:textAlignment="viewEnd"-->
+<!--                app:layout_constraintBottom_toBottomOf="@id/textViewTimeDisplay"-->
+<!--                app:layout_constraintEnd_toEndOf="@id/radioGroupColor"-->
+<!--                app:layout_constraintTop_toTopOf="@id/textViewTimeDisplay" />-->
+
+
+<!--            <Button-->
+<!--                android:id="@id/buttonApply"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_marginTop="10.0dip"-->
+<!--                android:text="应用时间设置"-->
+<!--                android:visibility="gone"-->
+<!--                app:layout_constraintEnd_toEndOf="@id/editTextTextPersonName"-->
+<!--                app:layout_constraintTop_toBottomOf="@id/editTextTextPersonName" />-->
+
+<!--        </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--    </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--</androidx.constraintlayout.widget.ConstraintLayout>-->
+
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:grid="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/app_bg">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:id="@+id/top">
+
+
+        <ImageButton
+            android:id="@id/imageButtonExit"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="15.0dip"
+            android:layout_marginLeft="15.0dip"
+            android:background="@drawable/btn_back"
+            android:scaleType="fitCenter"/>
+
+        <TextView
+            android:id="@id/titleTextview"
+            android:layout_width="100dp"
+            android:layout_height="40dp"
+            android:gravity="center"
+            android:letterSpacing="0.1"
+            android:textAlignment="center"
+            android:textStyle="bold"
+            android:fontFamily="@font/nohemi"
+            android:textColor="@color/white"
+            android:text="Clock"
+            android:layout_centerHorizontal="true"/>
+
+    </RelativeLayout>
+
+
+    <RelativeLayout
+        android:id="@+id/layoutClockOnOff"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_below="@id/top"
+        android:layout_margin="20dp"
+        android:background="@drawable/bg_card_2">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Clock On/Off"
+            android:layout_alignParentStart="true"
+            android:textColor="@color/white"
+            android:fontFamily="@font/nohemi"
+            android:layout_centerVertical="true"
+            android:layout_marginHorizontal="15dp"/>
+
+
+        <Switch
+            android:id="@+id/sbClock"
+            tools:ignore="UseSwitchCompatOrMaterialXml"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:thumbTint="@color/white"
+            android:trackTint="@color/purple_500"
+            android:layout_centerVertical="true"
+            android:layout_marginHorizontal="15dp"/>
+
+    </RelativeLayout>
+
+
+    <RelativeLayout
+        android:id="@+id/layoutNeedleColor"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_below="@id/layoutClockOnOff"
+        android:layout_margin="20dp"
+        android:background="@drawable/bg_card_2">
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Needle Color"
+            android:layout_alignParentStart="true"
+            android:textColor="@color/white"
+            android:fontFamily="@font/nohemi"
+            android:layout_centerVertical="true"
+            android:layout_marginHorizontal="15dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroupColor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginHorizontal="15dp"
+            android:orientation="horizontal"
+            android:layout_alignParentEnd="true">
+
+            <RadioButton
+                android:id="@+id/radioButtonColorBlack"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Black"
+                android:buttonTint="@color/white"
+                android:layout_marginHorizontal="5dp"
+                android:textColor="@color/white"
+                android:fontFamily="@font/nohemi"/>
+
+            <RadioButton
+                android:id="@+id/radioButtonColorWhite"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="White"
+                android:buttonTint="@color/white"
+                android:textColor="@color/white"
+                android:fontFamily="@font/nohemi"/>
+
+
+        </RadioGroup>
+
+    </RelativeLayout>
+
+
+    <com.machete.circle3d.Utily.RadioGridGroup
+        android:id="@+id/radioGroupPanelType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/layoutNeedleColor"
+        android:layout_marginHorizontal="20dp">
+
+        <RadioButton
+            android:id="@id/radioButtonTypeDigital"
+            android:layout_width="180dp"
+            android:layout_height="match_parent"
+            android:fontFamily="@font/nohemi"
+            android:textColor="@color/white"
+            android:buttonTint="@color/white"
+            android:padding="15dp"
+            android:text="Digital" />
+
+        <RadioButton
+            android:id="@id/radioButtonTypeSymbol"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Symbol"
+            android:padding="15dp"
+            android:layout_marginHorizontal="20dp"
+            android:buttonTint="@color/white"
+            android:fontFamily="@font/nohemi"
+            android:textColor="@color/white"
+            android:layout_weight="1.0" />
+
+        <RadioButton
+            android:id="@id/radioButtonTypeConstellion"
+            android:layout_width="180dp"
+            android:layout_height="wrap_content"
+            android:text="Constealltion"
+            android:padding="15dp"
+            android:buttonTint="@color/white"
+            android:fontFamily="@font/nohemi"
+            android:textColor="@color/white"
+            android:layout_weight="1.0" />
+
+        <RadioButton
+            android:id="@id/radioButtonTypeChinese"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/nohemi"
+            android:textColor="@color/white"
+            android:padding="15dp"
+            android:buttonTint="@color/white"
+            android:text="Zodiac" />
+
+
+    </com.machete.circle3d.Utily.RadioGridGroup>
+
+
+</RelativeLayout>
